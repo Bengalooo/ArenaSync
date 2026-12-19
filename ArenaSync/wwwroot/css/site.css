@@ -204,3 +204,6 @@ th a.sortuj.aktywny .strzalka { opacity: 1; }
 .arena-nav [data-bs-target="#panelDostepnosci"] { white-space: nowrap; }
 /* Menu zwinięte mimo szerokiego ekranu (site.js: ukladMenu) - przycisk Dostępność zostaje przy przycisku menu */
 .arena-nav.menu-zwiniete [data-bs-target="#panelDostepnosci"] { order: 0 !important; margin-left: auto !important; margin-right: .5rem !important; }
+
+/* Przyciski akcji przy meczach w wąskich kartach: zawijają się zamiast wychodzić poza kartę */
+.akcje-waskie { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .25rem; width: 8.25rem; margin-left: auto; }
