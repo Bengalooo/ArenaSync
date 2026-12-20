@@ -13,7 +13,7 @@
     }
 
     function zapiszZgode(wartosc) {
-        // Ciasteczko niezbędne: pamięta wybór przez rok (art. 173 Prawa telekomunikacyjnego)
+        // Ciasteczko niezbędne: pamięta wybór przez rok (art. 399 Prawa komunikacji elektronicznej)
         document.cookie = ZGODA + '=' + wartosc + '; max-age=31536000; path=/; SameSite=Lax';
         if (wartosc !== 'wszystkie') {
             // Bez zgody na pliki funkcjonalne ustawienia dostępności żyją tylko do zamknięcia karty
