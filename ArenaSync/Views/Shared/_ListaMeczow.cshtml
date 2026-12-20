@@ -49,10 +49,13 @@ else
                         <td class="@(wyroznij.Contains(m.GoscId) ? "fw-bold" : "")">@m.Gosc?.Nazwa</td>
                         @if (admin)
                         {
-                            <td class="text-end text-nowrap">
+                            @* W wąskich kartach (panel administratora) przyciski zawijają się do drugiej linii zamiast wychodzić poza kartę *@
+                            <td class="text-end @(pokazTurniej ? "" : "text-nowrap")">
+                                <div class="@(pokazTurniej ? "akcje-waskie" : "d-inline")">
                                 <a class="btn btn-accent btn-sm" asp-controller="Mecze" asp-action="Wynik" asp-route-id="@m.IdMeczu">Wynik<span class="visually-hidden">: @opisMeczu</span></a>
                                 <a class="btn btn-outline-light btn-sm" asp-controller="Mecze" asp-action="Edit" asp-route-id="@m.IdMeczu">Edytuj<span class="visually-hidden"> mecz @opisMeczu</span></a>
                                 <a class="btn btn-outline-danger btn-sm" asp-controller="Mecze" asp-action="Delete" asp-route-id="@m.IdMeczu">Usuń<span class="visually-hidden"> mecz @opisMeczu</span></a>
+                                </div>
                             </td>
                         }
                     </tr>
